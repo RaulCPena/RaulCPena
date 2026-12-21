@@ -50,7 +50,7 @@ Everything below ships under **[Big Beard Apps](https://bigbeardapps.com)**, my 
 
 Outside the studio:
 
-- **[BrokerMade](https://brokermade.com)**: real estate websites, built by a Texas broker.
+- **[BrokerMade](https://brokermade.com)**: real estate websites, built by someone who spent years paying for the wrong ones.
 - **[Cantera Realty](https://canterarealty.com)**: neighborhood guides, school data, and market numbers for Georgetown, Texas.
 - **[My site and blog](https://www.raulcpena.com)**: where I write about all of this. The list below syncs itself from it.
 
